@@ -58,6 +58,7 @@ To clone this repo without git history, use:
 
 
 npx degit your-username/your-repo my-new-project
+ok
 cd my-new-project
 .gitignore
 Make sure your .gitignore includes:
